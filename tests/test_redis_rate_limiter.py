@@ -34,7 +34,6 @@ def test_redis_fixed_window_limit():
 
     client.delete(key)
 
-def test_redis_fixed_window_client_isolation():
 
     client = redis.Redis(
         host="127.0.0.1",
